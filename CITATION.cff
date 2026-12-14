@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  If you use this material, please cite the article listed under preferred-citation.
+  Selected research code and data from a computational physics project at the Max Planck
+  Institute for Dynamics and Self-Organization (MPI-DS), which formed the basis of an MSc
+  thesis (2023) and the article; curated and documented in 2026. It is not the complete
+  implementation behind the thesis or the article.
+title: "Branched flow in active random walks: research code and data"
+type: software
+authors:
+  - family-names: Mok
+    given-names: King Hang
+keywords:
+  - branched flow
+  - caustics
+  - active random walks
+  - stochastic differential equations
+  - correlated random fields
+  - Julia
+preferred-citation:
+  type: article
+  title: "Branched flows in active random walks and the formation of ant trail patterns"
+  authors:
+    - family-names: Mok
+      given-names: King Hang
+    - family-names: Fleischmann
+      given-names: Ragnar
+  journal: "Physical Review Research"
+  volume: 5
+  start: "043299"
+  year: 2023
+  doi: 10.1103/PhysRevResearch.5.043299

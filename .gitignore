@@ -1,0 +1,23 @@
+# Simulation output written by the scripts (run from the repository root)
+data/data_files/
+data/plots/
+simulations/finite_radius/data/
+exploratory/*/data/
+exploratory/field_correlation_length/files/
+jobs/
+mean_sq_vy_cluster.jld2
+
+# Julia / Python / Jupyter by-products
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

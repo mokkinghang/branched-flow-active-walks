@@ -1,0 +1,44 @@
+To read the jld2 files containing only one single array, the dictionary key is the string "data" unless otherwise specified
+
+parameters.jld2:
+	- Contains the parameters of the simulation
+	- Keys: "gamma1", "gamma2", "m", "T0", "lc", "A", "w"
+	- All other jld2 files order the data following the orders of parameters in this array
+
+rc.jld2: 
+	- rc: 4*3*2 array containing the correlation radius r_c, dim1:m, dim2:T0, dim3:lc
+	- N=4096, averaged over 100 realized fields of the same set of parameters
+
+scin_max_arr_D1.jld2:
+	- An array containing the peak value of scintillation index for different values of gamma_1 (gamma_2 = 0)
+	- 4*1*2*5*3*13 array
+	- Each dim means: m, w, l_c, A, T_0, gamma_1
+
+scin_max_arr_D2.jld2:
+	- An array containing the peak value of scintillation index for different values of gamma_2 (gamma_1 = 0)
+	- 4*1*2*5*3*12 array
+	- Each dim means: m, w, l_c, A, T_0, gamma_2
+
+scin_max_x_arr_D1.jld2
+	- An array containing the peak position of scintillation index for different values of gamma_1 (gamma_2 = 0)
+	- Note that the simulation starts at x=-99, so we need to add +99 to the position to obtain x_p
+	- 4*1*2*5*3*13 array
+	- Each dim means: m, w, l_c, A, T_0, gamma_1
+
+scin_max_x_arr_D2.jld2
+	- An array containing the peak position of scintillation index for different values of gamma_2 (gamma_1 = 0)
+	- Note that the simulation starts at x=-99, so we need to add +99 to the position to obtain x_p
+	- 4*1*2*5*3*12 array
+	- Each dim means: m, w, l_c, A, T_0, gamma_2
+
+Sx0_arr_D1.jld2
+	- An array containing the scintillation index at the peak position without noise for different values of gamma_1 (gamma_2 = 0)
+	- 4*1*2*5*3*12 array
+	- Each dim means: m, w, l_c, A, T_0, gamma_1
+	- Adjusted by the bin size for different values of l_c
+
+Sx0_arr_D2.jld2
+	- An array containing the scintillation index at the peak position without noise for different values of gamma_2 (gamma_1 = 0)
+	- 4*1*2*5*3*12 array
+	- Each dim means: m, w, l_c, A, T_0, gamma_2
+	- Adjusted by the bin size for different values of l_c

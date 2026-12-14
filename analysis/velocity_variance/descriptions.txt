@@ -1,0 +1,12 @@
+To read the jld2 files containing only one single array, the dictionary key is the string "data" unless otherwise specified
+
+rc.jld2
+	- Values of r_c
+	- Dims: m, T0, lc
+
+parameters.jld2
+	- Keys: "lc", "m", "A", "T0", "t" (time array)
+
+vy_sq.jld2
+	- Contain the time evolution of of <v_y^2>
+	- Dims: lc, m, A, T0, t

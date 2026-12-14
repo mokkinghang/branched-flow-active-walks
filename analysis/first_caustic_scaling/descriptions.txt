@@ -1,0 +1,14 @@
+To read the jld2 files containing only one single array, the dictionary key is the string "data" unless otherwise specified
+
+df.jld2
+	- Contains the mean distances to first caustics
+	- 5D array, each dimension represents w, A, T_0, m, l_c 
+
+parameters.jld2
+	- Contains the parameters for scaling_law.ipynb
+	- Keys: "m", "w", "T0", "A", "lc"
+
+
+rc.jld2
+	- Contains the values of r_c
+	- r_c is a 3D array, each dimension represents m, T_0 and w

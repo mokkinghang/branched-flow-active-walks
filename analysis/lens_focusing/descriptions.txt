@@ -1,0 +1,8 @@
+hist.jld2
+	- Contain the histograms for parallel rays through ridge/lens (keys: "ridge", "lens")
+	- dims: x,y,gamma2 (an array of gamma2 is contained in the file, with key "gamma2")
+	- domain: [-40,40] x [-40,40]
+	- Ridge/lens centered at x=-30 (sign corrected; see docs/research_notes.md), sigma_x=1.0 (for both), sigma_y=40.0 (for lens only)
+
+focus_idx.jld2
+	- Contain a single tuple of the focus (x_f, y_f) in terms of index in 500*500 array

@@ -1,0 +1,16 @@
+correlation_radius.ipynb is a notebook containing the codes for generating r_c for different parameters
+To read the jld2 files containing only one single array, the dictionary key is the string "data" unless otherwise specified
+All of the following are generated data that can be regenerated using the codes contained in the notebook
+
+rc_plot.jld2:
+	- Contains correlation radius from correlation_radius.ipynb for plotting r_c against m
+	- Keys: "rc", "m", "T0", "lc"
+	- "rc" contains a 3D array each dimension of which represents m, T_0 and l_c
+
+rc_plot_2.jld2
+	- Contains correlation radius from correlation_radius.ipynb for plotting r_c against T_0
+	- Keys: "rc", "m", "T0", "lc"
+	- "rc" contains a 3D array each dimension of which represents m, T_0 and l_c
+
+C0.jld2
+	- Contains C(0) for different parameters m,T0 and lc
